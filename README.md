@@ -15,5 +15,5 @@ verbatim in every scene prompt, seed 42), locks the sound (rain loop, lantern
 hum, one piano motif, no dialogue), and locks the look (teal-blue rainy night,
 warm amber lantern key light, same grade throughout).
 
-Run it: `python3 main.py` — writes `/output/entry.txt` (963 characters,
+Run it: `python3 main.py` — writes `/output/entry.txt` (981 characters,
 UTF-8, within the 1–1000 gate).
