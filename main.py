@@ -10,7 +10,7 @@ import os
 ENTRY = (
     "MILO FORMULA. Template per scene: [SHOT] Milo, orange tabby cat - round face, "
     "amber eyes, white chest patch, striped tail, red scarf - [ACTION] in [PLACE]; "
-    "rain; lantern glow; camera [CAM]; light [LIGHT]; sound [SOUND]. "
+    "rain; brass lantern, warm paper glow; camera [CAM]; light [LIGHT]; sound [SOUND]. "
     "LOCK: paste the cat block verbatim in every prompt; seed 42; one reference frame. "
     "S1 Rainy street: Milo shakes off rain, lantern flickers on. "
     "S2 Alley: follows the glow, puddle reflections. "
